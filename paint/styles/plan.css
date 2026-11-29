@@ -1,3 +1,33 @@
+@font-face{
+    font-family: ScienceGothic;
+    src: url(../fonts/science-gothic/static/ScienceGothic_Condensed-Regular.ttf);
+}
+
 img{
     max-width: 90%;
 }
+
+.primary{
+    background-color: #03BBC3;
+}
+.secondary{
+    background-color: #E53319;
+    color: #FFF
+}
+.accent1{
+    background-color: #000000;
+    color: #FFF;
+}
+.accent2{
+    background-color: #008000;
+    color: #FFF
+}
+
+.main-font{
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.title-font{
+    font-family: ScienceGothic;
+}
+
