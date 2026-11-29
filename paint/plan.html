@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en-us">
+	<head>
+		<meta charset="utf-8" />
+		<title>Site Plan</title>
+		<link type="text/css" rel="stylesheet" href="styles/plan.css" />
+	</head>
+
+	<body>
+		<header>
+			<h1>HexPal Project Plan</h1>
+			<h2>Cordell Winward</h2>
+			<h2>WDD 131.01</h2>
+			<!-- In the header above, add the name or your site, your name and class number. For example if you are in section 3 you would put WDD 131.03 -->
+		</header>
+		<main>
+			
+			<hr />
+			<h2>Overview</h2>
+			<h3>Purpose</h3>
+			<p>The purpose of this site is to help people find a color they like and locate the paint color closest to that color</p>
+			<!-- change this -->
+
+			<h3>Audience</h3>
+			<p>Anyone trying to paint a room or house trying to choose the color they want</p>
+			<!-- change this -->
+
+			<h3>Dynamic elements</h3>
+			<p>It will dynamically display the color correlated with the HEX code the user entered. It will also dynamically load the paint colors from an API that are closest to that color</p>
+
+            <h3>API USED</h3>
+            <p>Paint Color HQ -- Link: <a href="https://www.paintcolorhq.com/api" target="_blank">https://www.paintcolorhq.com/api</a></p>
+			<!-- change this -->
+
+			<hr />
+			<h2>Branding</h2>
+			<h3>Website Logo</h3>
+			<!-- Replace this with some sort of logo for your site.  A logo can be as simple as the name of your site in a nice font :) -->
+			<img src="images/logo-full.png" alt="Full Logo image" />
+			<img src="images/logo-hex.png" alt="Small Logo image" />
+			<hr />
+			<h2>Style Guide</h2>
+
+			<h3>Color Palette</h3>
+			<!--  The colors you choose for a website are one of the most important decisions you will make. Follow the instructions on the activity in iLearn then return and replace the color codes below with the hex color codes (the 6 digit numbers that show at the bottom of each color) for the colors you have chosen below.  You should have at least 2 colors but do not have to fill in all 4 if you do not need them.  -->
+
+			<!-- Copy and paste the URL to your finished palette below Make sure to paste it into both spots -->
+			Palette URL:
+			<a
+				href="https://coolors.co/03bbc3-e53319-008000-000000"
+				target="_blank"
+				>https://coolors.co/03bbc3-e53319-008000-000000</a
+			>
+
+			<table class="colors">
+				<tbody>
+					<tr>
+						<th>Primary</th>
+						<th>Secondary</th>
+						<th>Accent 1</th>
+						<th>Accent 2</th>
+					</tr>
+					<!-- Replace the numbers in the boxes below with your hex color codes. Then switch to the site-plan.css file and change your colors there as well. -->
+					<tr>
+						<td class="primary">#03BBC3</td>
+						<td class="secondary">#E53319</td>
+						<td class="accent1">#000000</td>
+						<td class="accent2">#008000</td>
+					</tr>
+				</tbody>
+			</table>
+
+			
+
+			<h3>Pseudocode for your project</h3>
+
+			<p>
+				I will lay out the site with HTML and CSS. The Home page will be static. The child page will contain the dynamic elements. The form will have an event listener that changes the color of the chosen color div when a HEX code is entered. Below the API to Paint Color HQ will be called with the relevant Hex code pulling objects back of the closest paint colors to the entered HEX codes. Those objects will then allow me to pull the information I need about the paint color that most closely matches the returned colors and load it on the page.
+			</p>
+
+			<h3>Wireframes</h3>
+			<p>
+				Create wireframes for your project page(s). One for each page and list them
+				here. 
+			</p>
+
+			<h3>Landing page</h3>
+			<p>
+				Pretty much just the wireframe. Mostly just the main landing page to the site with a link to the page to enter HEX colors.
+			</p>
+			<img src="images/wireframes/home-page.jpg" alt="home page wireframe" />
+
+			<h3>Page 2</h3>
+			<p>
+				The wireframe is pretty descriptive. It will allow the user to enter a hex code and then it will display that color to the user and return and load the existing paint colors that are most like that color.
+			</p>
+			<img src="images/wireframes/child-page.jpg" alt="page 2 wireframe" />
+		</main>
+	</body>
+</html>
