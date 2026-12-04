@@ -1,0 +1,1 @@
+// GET https://www.paintcolorhq.com/api/color-match?hex=7F9B8E
